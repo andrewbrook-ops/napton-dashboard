@@ -35,12 +35,12 @@
   ],
   "weather": {
     "current": {
-      "temp": 7,
-      "feelsLike": 6,
-      "desc": "Light rain",
-      "wind": "NW 7 km/h",
-      "humidity": 94,
-      "icon": "🌦️"
+      "temp": 5,
+      "feelsLike": 4,
+      "desc": "Mist",
+      "wind": "SW 9 km/h",
+      "humidity": 96,
+      "icon": "🌫️"
     },
     "forecast": [
       {
