@@ -36,10 +36,10 @@
   "weather": {
     "current": {
       "temp": 9,
-      "feelsLike": 6,
-      "desc": "Cloudy ",
-      "wind": "WSW 23 km/h",
-      "humidity": 89,
+      "feelsLike": 5,
+      "desc": "Overcast ",
+      "wind": "SW 23 km/h",
+      "humidity": 85,
       "icon": "☁️"
     },
     "forecast": [
@@ -52,17 +52,17 @@
       },
       {
         "day": "Fri",
-        "high": 12,
+        "high": 13,
         "low": 11,
         "icon": "☁️",
-        "rain": 21
+        "rain": 25
       },
       {
         "day": "Sat",
         "high": 12,
-        "low": 4,
-        "icon": "🌦️",
-        "rain": 28
+        "low": 5,
+        "icon": "☁️",
+        "rain": 25
       }
     ]
   },
