@@ -35,34 +35,34 @@
   ],
   "weather": {
     "current": {
-      "temp": 5,
-      "feelsLike": 1,
-      "desc": "Clear ",
-      "wind": "WSW 23 km/h",
-      "humidity": 86,
-      "icon": "☀️"
+      "temp": 3,
+      "feelsLike": 0,
+      "desc": "Partly Cloudy ",
+      "wind": "WSW 12 km/h",
+      "humidity": 89,
+      "icon": "🌤️"
     },
     "forecast": [
-      {
-        "day": "Sat",
-        "high": 12,
-        "low": 4,
-        "icon": "☁️",
-        "rain": 26
-      },
       {
         "day": "Sun",
         "high": 11,
         "low": 3,
         "icon": "☁️",
-        "rain": 24
+        "rain": 22
       },
       {
         "day": "Mon",
         "high": 10,
         "low": 6,
         "icon": "☀️",
-        "rain": 9
+        "rain": 8
+      },
+      {
+        "day": "Tue",
+        "high": 10,
+        "low": 6,
+        "icon": "🌦️",
+        "rain": 25
       }
     ]
   },
